@@ -182,3 +182,373 @@ footer {
 footer p {
   opacity: .8;
 }
+/* =========================
+   Global Styles
+========================= */
+
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+  font-family: "Segoe UI", sans-serif;
+}
+
+html {
+  scroll-behavior: smooth;
+}
+
+body {
+  background: #f8fafc;
+  color: #1e293b;
+  line-height: 1.7;
+  overflow-x: hidden;
+}
+
+img {
+  max-width: 100%;
+  display: block;
+}
+
+.container {
+  width: 90%;
+  max-width: 1200px;
+  margin: auto;
+}
+
+a {
+  text-decoration: none;
+}
+
+ul {
+  list-style: none;
+}
+
+/* =========================
+   Navbar
+========================= */
+
+header {
+  background: #0f172a;
+  position: sticky;
+  top: 0;
+  z-index: 100;
+}
+
+nav {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding: 20px 0;
+}
+
+.logo {
+  color: white;
+  font-size: 28px;
+  font-weight: bold;
+}
+
+nav ul {
+  display: flex;
+  gap: 30px;
+}
+
+nav ul a {
+  color: white;
+  transition: .3s;
+}
+
+nav ul a:hover {
+  color: #38bdf8;
+}
+
+/* =========================
+   Hero
+========================= */
+
+.hero {
+  background: linear-gradient(
+    135deg,
+    #0f172a,
+    #1e3a8a
+  );
+  color: white;
+  padding: 120px 0;
+  text-align: center;
+}
+
+.hero h1 {
+  font-size: clamp(2.2rem, 6vw, 3.5rem);
+  margin-bottom: 20px;
+}
+
+.hero p {
+  max-width: 700px;
+  margin: auto;
+  margin-bottom: 30px;
+}
+
+/* =========================
+   Buttons
+========================= */
+
+.btn {
+  display: inline-block;
+  background: #38bdf8;
+  color: white;
+  padding: 14px 30px;
+  border-radius: 8px;
+  transition: .3s;
+}
+
+.btn:hover {
+  background: #0284c7;
+}
+
+/* =========================
+   Sections
+========================= */
+
+section {
+  padding: 80px 0;
+}
+
+.section-title {
+  text-align: center;
+  margin-bottom: 50px;
+}
+
+.section-title h2 {
+  font-size: clamp(2rem, 4vw, 2.5rem);
+  color: #0f172a;
+}
+
+.section-title p {
+  color: #64748b;
+}
+
+/* =========================
+   Cards
+========================= */
+
+.grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(280px, 1fr));
+  gap: 25px;
+}
+
+.card {
+  background: white;
+  padding: 30px;
+  border-radius: 12px;
+  box-shadow: 0 5px 20px rgba(0,0,0,.08);
+  transition: .3s;
+}
+
+.card:hover {
+  transform: translateY(-8px);
+}
+
+.card h3 {
+  margin-bottom: 15px;
+  color: #1e3a8a;
+}
+
+/* =========================
+   Contact
+========================= */
+
+.contact-box {
+  background: white;
+  padding: 40px;
+  border-radius: 12px;
+  box-shadow: 0 5px 20px rgba(0,0,0,.08);
+}
+
+input,
+textarea {
+  width: 100%;
+  padding: 15px;
+  margin: 10px 0;
+  border: 1px solid #cbd5e1;
+  border-radius: 8px;
+}
+
+textarea {
+  resize: vertical;
+}
+
+button {
+  background: #1e3a8a;
+  color: white;
+  border: none;
+  padding: 15px 25px;
+  border-radius: 8px;
+  cursor: pointer;
+  transition: .3s;
+}
+
+button:hover {
+  opacity: .9;
+}
+
+/* =========================
+   Footer
+========================= */
+
+footer {
+  background: #0f172a;
+  color: white;
+  text-align: center;
+  padding: 30px;
+}
+
+footer p {
+  opacity: .8;
+}
+
+/* =========================
+   Tablet Devices
+========================= */
+
+@media (max-width: 992px) {
+
+  .hero {
+    padding: 100px 0;
+  }
+
+  section {
+    padding: 70px 0;
+  }
+
+  nav ul {
+    gap: 20px;
+  }
+}
+
+/* =========================
+   Mobile Devices
+========================= */
+
+/* Global */
+
+html {
+  scroll-behavior: smooth;
+}
+
+body {
+  overflow-x: hidden;
+}
+
+img {
+  max-width: 100%;
+  height: auto;
+  display: block;
+}
+
+/* Container */
+
+.container {
+  width: min(90%, 1200px);
+  margin: auto;
+}
+
+/* Hero */
+
+.hero {
+  padding: clamp(60px, 10vw, 120px) 20px;
+}
+
+.hero h1 {
+  font-size: clamp(2rem, 6vw, 4rem);
+}
+
+.hero p {
+  font-size: clamp(1rem, 2vw, 1.2rem);
+  max-width: 700px;
+  margin: 20px auto;
+}
+
+/* Section Titles */
+
+.section-title h2 {
+  font-size: clamp(1.8rem, 4vw, 3rem);
+}
+
+.section-title p {
+  font-size: clamp(0.9rem, 2vw, 1.1rem);
+}
+
+/* Cards */
+
+.grid {
+  display: grid;
+  grid-template-columns: repeat(
+    auto-fit,
+    minmax(min(280px, 100%), 1fr)
+  );
+  gap: clamp(15px, 2vw, 25px);
+}
+
+.card {
+  padding: clamp(20px, 3vw, 30px);
+}
+
+/* Contact */
+
+.contact-box {
+  padding: clamp(20px, 4vw, 40px);
+}
+
+input,
+textarea,
+button {
+  font-size: 1rem;
+}
+
+/* Responsive Navbar */
+
+@media (max-width: 768px) {
+
+  nav {
+    flex-direction: column;
+    gap: 15px;
+  }
+
+  nav ul {
+    flex-wrap: wrap;
+    justify-content: center;
+    gap: 15px;
+  }
+
+  .btn,
+  button {
+    width: 100%;
+    max-width: 300px;
+  }
+}
+
+/* Very Small Devices */
+
+@media (max-width: 320px) {
+
+  .logo {
+    font-size: 20px;
+  }
+
+  nav ul {
+    gap: 10px;
+  }
+}
+
+/* Ultra Wide Screens */
+
+@media (min-width: 1600px) {
+
+  .container {
+    max-width: 1400px;
+  }
+
+  .hero h1 {
+    font-size: 5rem;
+  }
+}
